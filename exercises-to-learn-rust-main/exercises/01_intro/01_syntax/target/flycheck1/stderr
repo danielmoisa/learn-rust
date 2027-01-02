@@ -1,0 +1,4 @@
+    Checking syntax v0.1.0 (/home/danim/proj/learn-rust/exercises-to-learn-rust-main/exercises/01_intro/01_syntax)
+error: could not compile `syntax` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `syntax` (lib test) due to 2 previous errors
